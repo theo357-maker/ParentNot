@@ -2,7 +2,7 @@
   "name": "CS la Colombe - Espace Parent",
   "short_name": "CS Parent",
   "description": "Suivez la scolarité de vos enfants en temps réel",
-  "start_url": "/parent.html",
+  "start_url": "parent.html",
   "display": "standalone",
   "background_color": "#3498db",
   "theme_color": "#3498db",
